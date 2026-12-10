@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student portfolio of Alex Morgan, a computer science student and aspiring software developer.">
+  <title>Alex Morgan — Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Alex Morgan home"><span class="brand-mark">A</span><span>alex<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT</p>
+        <h1>Curious mind.<br><span class="accent-text">Creative builder.</span></h1>
+        <p class="hero-description">Hey, I’m Alex — a student exploring the intersection of thoughtful design and useful technology. I love turning ideas into things people can use.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><span class="meta-icon">⌖</span> Boston, MA</span>
+          <span><span class="meta-icon">✳</span> Open to internships</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of Alex's workspace">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+        <div class="art-card">
+          <div class="art-card-top"><span></span><span></span><span></span><small>BUILDING IDEAS</small></div>
+          <div class="art-code">
+            <p><span class="code-muted">01</span> <span class="code-purple">const</span> <span class="code-blue">curiosity</span> = <span class="code-yellow">true</span>;</p>
+            <p><span class="code-muted">02</span> <span class="code-purple">while</span> (curiosity) {</p>
+            <p><span class="code-muted">03</span> &nbsp; learn<span class="code-pink">()</span>;</p>
+            <p><span class="code-muted">04</span> &nbsp; build<span class="code-pink">("something good")</span>;</p>
+            <p><span class="code-muted">05</span> }</p>
+          </div>
+          <div class="art-card-footer"><span class="footer-star">✳</span><span>MADE WITH INTENTION</span></div>
+        </div>
+        <div class="floating-note note-top">ideas → impact</div>
+        <div class="floating-note note-bottom"><span>✦</span> always learning</div>
+        <div class="art-spark spark-one">✳</div>
+        <div class="art-spark spark-two">✦</div>
+      </div>
+      <a class="scroll-hint" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section section-tint" id="about">
+      <div class="container about-grid">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Learning by<br>making <span class="accent-text">things.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="about-lead">I’m a second-year computer science student who believes the best way to learn is to make something real.</p>
+          <p>From my first lines of code to the projects I’m working on today, I’ve been drawn to the process of solving problems with both logic and imagination. I’m currently exploring web development, human-centered design, and the many ways technology can make everyday life a little better.</p>
+          <div class="about-facts">
+            <div><strong>02<span>+</span></strong><span>years learning<br>and building</span></div>
+            <div><strong>06<span>+</span></strong><span>projects made<br>with curiosity</span></div>
+            <div><strong>∞</strong><span>cups of coffee<br>and new ideas</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section container" id="skills">
+      <div class="section-heading centered">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Things I’m <span class="accent-text">learning.</span></h2>
+        <p class="section-intro">A growing collection of tools and ideas I use to bring projects to life.</p>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon icon-coral">&lt;/&gt;</span><h3>Development</h3><p>Building the foundations of the web and learning how to make them work beautifully.</p><div class="tag-list"><span>HTML & CSS</span><span>JavaScript</span><span>Python</span></div></article>
+        <article class="skill-card"><span class="skill-icon icon-lilac">✳</span><h3>Design</h3><p>Thinking through the details that make a product feel clear, considered, and easy to use.</p><div class="tag-list"><span>Figma</span><span>UI basics</span><span>Prototyping</span></div></article>
+        <article class="skill-card"><span class="skill-icon icon-yellow">⌘</span><h3>Foundations</h3><p>Practicing the problem-solving skills that help me write better, more thoughtful code.</p><div class="tag-list"><span>Git & GitHub</span><span>Data structures</span><span>Teamwork</span></div></article>
+      </div>
+    </section>
+
+    <section class="projects section section-tint" id="projects">
+      <div class="container">
+        <div class="projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">SELECTED PROJECTS</p>
+            <h2>Little ideas,<br><span class="accent-text">made real.</span></h2>
+          </div>
+          <p class="projects-intro">A few things I’ve built while learning, experimenting, and figuring it out along the way.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-visual visual-planner">
+              <div class="planner-window"><div class="planner-top"><span>daylight</span><span>☼</span></div><div class="planner-date">MONDAY, OCTOBER 14</div><div class="planner-title">Make room<br>for what matters.</div><div class="planner-task"><i></i> Review lecture notes <b>9:00</b></div><div class="planner-task"><i></i> Work on portfolio <b>11:30</b></div><div class="planner-task"><i></i> Take a proper break <b>1:00</b></div></div>
+              <span class="visual-label">01 / PRODUCTIVITY</span>
+            </div>
+            <div class="project-info"><div><h3>Daylight</h3><p>A calmer way to plan a busy student day.</p></div><a href="#contact" aria-label="Ask me about Daylight">↗</a></div>
+            <div class="project-tags"><span>HTML/CSS</span><span>JavaScript</span><span>UI Design</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual visual-garden">
+              <div class="garden-sun"></div><div class="garden-title">grow at<br>your own pace<span>.</span></div><div class="garden-plant plant-one">✿</div><div class="garden-plant plant-two">✳</div><div class="garden-plant plant-three">❋</div><div class="garden-ground"></div>
+              <span class="visual-label">02 / COMMUNITY</span>
+            </div>
+            <div class="project-info"><div><h3>Campus Garden</h3><p>A concept for connecting students through shared spaces.</p></div><a href="#contact" aria-label="Ask me about Campus Garden">↗</a></div>
+            <div class="project-tags"><span>Figma</span><span>Research</span><span>Prototyping</span></div>
+          </article>
+        </div>
+        <p class="project-footnote"><span>✳</span> More experiments are always in progress.</p>
+      </div>
+    </section>
+
+    <section class="education section container" id="education">
+      <div class="education-grid">
+        <div class="section-heading">
+          <p class="eyebrow">THE LEARNING NEVER STOPS</p>
+          <h2>My path <span class="accent-text">so far.</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div><div class="timeline-date">2024 — 2028 <span>IN PROGRESS</span></div>
+            <h3>B.S. Computer Science</h3><p class="timeline-place">Northeastern University · Boston, MA</p>
+            <p class="timeline-description">Exploring software development, design, and the fundamentals of computer science. Expected graduation: May 2028.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"></div><div class="timeline-date">2020 — 2024</div>
+            <h3>High School Diploma</h3><p class="timeline-place">Lincoln High School · Boston, MA</p>
+            <p class="timeline-description">Graduated with honors. Found my love for problem-solving through a first computer science class.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow"><span class="status-dot"></span> HAVE A PROJECT IN MIND?</p>
+        <h2>Let’s make<br>something <span class="accent-text">meaningful.</span></h2>
+        <p>I’m always happy to meet kind people, swap ideas, or hear about opportunities to learn and contribute.</p>
+        <a class="button button-light" href="mailto:alex.morgan@example.com">Say hello <span aria-hidden="true">↗</span></a>
+        <div class="contact-decoration decoration-one">✳</div><div class="contact-decoration decoration-two">✦</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">A</span><span>alex<span class="brand-dot">.</span></span></a>
+      <p>Designed and built with curiosity <span>✳</span></p>
+      <p>© <span id="current-year">2026</span> Alex Morgan</p>
+    </div>
+  </footer>
+</body>
+</html>
